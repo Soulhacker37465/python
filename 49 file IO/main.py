@@ -1,0 +1,5 @@
+f = open("myfile.txt")
+# print(f)
+text = f.read()
+print(text)
+f.close()
